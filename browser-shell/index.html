@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>浏览器壳</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      color: #333;
+    }
+    .container { text-align: center; }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    p { color: #666; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Electron 浏览器壳</h1>
+    <p>当前为占位页面，后续替换为目标网站</p>
+  </div>
+  <script>
+    // 测试本地存储是否正常工作
+    localStorage.setItem('__shell_test__', Date.now().toString())
+    console.log('本地存储可用:', localStorage.getItem('__shell_test__'))
+  </script>
+</body>
+</html>

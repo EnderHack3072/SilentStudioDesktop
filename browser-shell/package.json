@@ -1,0 +1,13 @@
+{
+  "name": "browser-shell",
+  "version": "1.0.0",
+  "description": "极简 Electron 浏览器壳",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3"
+  }
+}
